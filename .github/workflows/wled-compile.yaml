@@ -29,7 +29,7 @@ jobs:
         find /tmp/WLEDtemp -maxdepth 1 -mindepth 1 -name "*" -type d >> /tmp/WLEDtemp/wledfoldername
         cd `cat /tmp/WLEDtemp/wledfoldername`       
         
-        pio run -e esp32dev || pio run -e esp32dev
+        pio run -e esp32dev_purspec || pio run -e esp32dev_purspec
     - name: Copy Files
       run: |
         cd $GITHUB_WORKSPACE
