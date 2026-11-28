@@ -38,8 +38,9 @@ jobs:
     - name: Commit Files
       run: |
         cd $GITHUB_WORKSPACE
-        git config user.name "GitHub Actions Bot"
-        git config user.email "<>"
+        git config user.name "Sun weixin"
+        git config user.email "sunwx2003@hotmail.com"
         git add $GITHUB_WORKSPACE/WLED_17.0.0-devV5_ESP32.bin
         git add $GITHUB_WORKSPACE/last_update_date.txt
         git commit -m "Commit WLED_17.0.0-devV5_ESP32.bin Build"
+        git push
